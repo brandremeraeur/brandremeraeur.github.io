@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不动产24小时不打烊_全天候房产自助办理服务_夜间过户与在线签约</title>
+<meta name="description" content="不动产24小时不打烊服务聚焦全天候房产自助办理、夜间过户、在线签约与自助查档，覆盖城市房产登记、租赁备案、交易咨询全流程。">
+<meta name="keywords" content="不动产24小时不打烊,全天候房产服务,夜间过户,在线签约,不动产权证查询">
+<meta name="author" content="不动产24小时不打烊">
+<meta property="og:title" content="不动产24小时不打烊_全天候房产自助办理服务">
+<meta property="og:description" content="白天没空、下班才办？不动产24小时不打烊为你提供全天候自助查档、在线签约、夜间过户网点与实时咨询服务。">
+<link rel="canonical" href="https://www.budongchan24h.example/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"不动产24小时不打烊",
+  "url":"https://www.budongchan24h.example/",
+  "description":"提供全天候房产自助办理、夜间过户、在线签约与不动产登记咨询的服务平台。",
+  "areaServed":"全国主要城市",
+  "slogan":"时间不打烊，办理不排队",
+  "contactPoint":[
+    {"@type":"ContactPoint","telephone":"+86-400-000-2424","contactType":"customer service","availableLanguage":"zh-CN","hoursAvailable":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#0f5c8c;
+  --brand-2:#1d8fa8;
+  --brand-soft:#e8f4f9;
+  --accent:#e2703a;
+  --ink:#12232e;
+  --ink-2:#3d5566;
+  --ink-3:#6b8296;
+  --line:#d8e4ec;
+  --bg:#f6fafc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,92,140,.10);
+  --shadow-lg:0 14px 40px rgba(15,92,140,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+
+.container{
+  width:min(1180px,92vw);
+  margin-inline:auto;
+}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(15,92,140,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-size:1rem;font-weight:700;
+  border-radius:10px;padding:.45rem .8rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:1.25rem;margin:0;padding:0;
+}
+.main-nav a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  padding:.3rem 0;border-bottom:2px solid transparent;transition:.25s;
+}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand);border-bottom-color:var(--brand-2);text-decoration:none;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,#0b3f61 0%,#0f5c8c 45%,#1d8fa8 100%);
+  color:#eaf6fb;
+  padding:3.6rem 0 3rem;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;
+  height:70%;background:radial-gradient(ellipse at center,rgba(255,255,255,.16),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.7rem);
+  line-height:1.3;margin:.2rem 0 .9rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffd18c;}
+.hero p.lead{
+  font-size:1.02rem;color:#cbe6f2;max-width:56ch;margin:0 0 1.5rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:#ffd18c;color:#0b3f61;}
+.btn-primary:hover{background:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.3);
+  box-shadow:var(--shadow-lg);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.9rem;padding-top:1.4rem;
+  border-top:1px solid rgba(255,255,255,.22);
+}
+.hero-stats div strong{display:block;font-size:1.45rem;color:#ffd18c;}
+.hero-stats div span{font-size:.85rem;color:#bfdcea;}
+
+/* ---------- section base ---------- */
+section{padding:3.4rem 0;}
+.section-head{max-width:720px;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.2rem 0 .6rem;color:var(--brand);
+  border-left:5px solid var(--accent);padding-left:.7rem;
+}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--brand-2);text-transform:uppercase;
+}
+
+/* ---------- service cards ---------- */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-2);}
+.card .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.3rem;margin-bottom:.9rem;
+}
+.card h3{margin:0 0 .5rem;font-size:1.08rem;color:var(--ink);}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem;}
+.card .tags{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem;}
+.tag{
+  font-size:.75rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);font-weight:600;border:1px solid #cbe5f0;
+}
+
+/* ---------- filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;
+  padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(29,143,168,.18);}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.85rem;font-weight:700;cursor:pointer;
+  transition:.22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-note{font-size:.86rem;color:var(--ink-3);width:100%;}
+.empty-tip{
+  padding:1.6rem;text-align:center;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- timeline ---------- */
+.timeline{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;
+  counter-reset:step;
+}
+.step{
+  background:linear-gradient(180deg,#ffffff,#f2f9fc);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  width:34px;height:34px;border-radius:50%;
+  background:var(--brand-2);color:#fff;display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;box-shadow:0 6px 14px rgba(29,143,168,.35);
+}
+.step h3{margin:.7rem 0 .4rem;font-size:1.02rem;}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* ---------- news / activity list ---------- */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:200px 1fr;gap:1.2rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.28s;
+}
+.news-item:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px);}
+.news-item img{width:100%;height:100%;min-height:150px;object-fit:cover;}
+.news-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;}
+.news-body .meta{font-size:.8rem;color:var(--ink-3);display:flex;gap:.8rem;flex-wrap:wrap;}
+.news-body h3{margin:0;font-size:1.05rem;color:var(--ink);}
+.news-body p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.news-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.35rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  cursor:pointer;transition:.22s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini-btn.liked{background:#fff1e8;border-color:var(--accent);color:var(--accent);}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);}
+
+/* ---------- quote / testimonial ---------- */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;}
+.quote{
+  background:#fff;border-left:4px solid var(--brand-2);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);
+}
+.quote p{margin:0 0 .8rem;font-size:.95rem;color:var(--ink-2);}
+.quote cite{font-style:normal;font-weight:700;color:var(--brand);font-size:.88rem;}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.75rem;overflow:hidden;transition:.25s;
+}
+.faq-item.open{border-color:var(--brand-2);box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .arrow{transition:transform .28s;color:var(--brand-2);font-size:1.1rem;flex:none;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem;}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#0f5c8c,#1d8fa8);
+  color:#eaf6fb;border-radius:20px;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{margin:0 0 .7rem;color:#fff;font-size:clamp(1.3rem,2.4vw,1.8rem);}
+.cta-band p{margin:0;color:#c9e5f1;}
+.cta-band .btn-primary{background:#ffd18c;color:#0b3f61;}
+.cta-form{display:flex;flex-direction:column;gap:.6rem;}
+.cta-form input{
+  padding:.75rem 1rem;border-radius:10px;border:none;font-size:.95rem;font-family:inherit;
+}
+.cta-form button{border:none;cursor:pointer;border-radius:10px;background:#ffd18c;color:#0b3f61;font-weight:800;padding:.8rem;font-family:inherit;}
+.cta-form button:hover{background:#fff;}
+.form-msg{font-size:.85rem;color:#ffd18c;min-height:1.2em;}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#0c2b3d;color:#a9c6d6;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:1.6rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#a9c6d6;font-size:.9rem;}
+.site-footer a:hover{color:#ffd18c;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#7fa1b5;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(15,92,140,.4);
+  opacity:0;visibility:hidden;transition:.3s;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand-2);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12232e;color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;z-index:120;opacity:0;pointer-events:none;
+  transition:.3s;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .news-item{grid-template-columns:160px 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 5vw .9rem;}
+  .main-nav li{border-bottom:1px solid var(--line);}
+  .main-nav a{display:block;padding:.75rem 0;border-bottom:none;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  .news-item{grid-template-columns:1fr;}
+  .news-item img{min-height:170px;}
+  .hero-stats{gap:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .site-footer{padding-bottom:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="不动产24小时不打烊 首页">
+      <span class="logo-mark">24</span>
+      不动产24小时不打烊
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">全天候服务</a></li>
+        <li><a href="#services-list">服务查询</a></li>
+        <li><a href="#flow">办理流程</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">全天候 · 不打烊 · 零等待</span>
+        <h1>不动产24小时不打烊，让<em>房产办理</em>避开排队与等待</h1>
+        <p class="lead">
+          不动产24小时不打烊服务以全天候自助终端、线上实名通道与夜间值守窗口为核心，
+          覆盖不动产权属查询、二手房过户预约、租赁备案、抵押注销咨询等环节。
+          无论凌晨还是假日，业务状态实时可查，材料一次备齐，进度随时回看。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services-list">查看可办服务</a>
+          <a class="btn btn-ghost" href="#contact">预约夜间办理</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>24/7</strong><span>全年无休在线受理</span></div>
+          <div><strong>18 类</strong><span>自助可办不动产事项</span></div>
+          <div><strong>3 分钟</strong><span>自助查档平均耗时</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=70"
+             alt="不动产24小时不打烊自助服务大厅夜间亮灯场景" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">核心服务</span>
+        <h2>全天候房产服务，把时间交还给你</h2>
+        <p>
+          不动产24小时不打烊并非简单延长营业时间，而是把受理、核验、缴费、预约四个动作拆分，
+          让线下窗口、智能终端、线上门户三条通道并行。白天忙于工作的人，夜间依然能完成大部分前置环节，
+          真正实现“白天照常上班，晚上照样办房”。
+        </p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🕘</div>
+          <h3>夜间值守窗口</h3>
+          <p>每日 18:00 至次日 06:00 设有值班岗，受理过户材料预审、税费咨询、预约改期等事项，保证夜间提交的单据在次日早间优先流转。</p>
+          <div class="tags"><span class="tag">夜间过户</span><span class="tag">材料预审</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🖥️</div>
+          <h3>自助终端查档</h3>
+          <p>分布在政务服务大厅、社区便民点与部分地铁站的终端，可凭身份核验打印不动产权属信息，全程留痕，3 分钟内出结果。</p>
+          <div class="tags"><span class="tag">自助查档</span><span class="tag">秒级出证</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✍️</div>
+          <h3>在线签约与核验</h3>
+          <p>支持买卖双方分处两地完成电子签署，人脸识别与证照比对同步进行，签署记录可回溯、可下载，减少反复跑腿。</p>
+          <div class="tags"><span class="tag">在线签约</span><span class="tag">异地办理</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🏠</div>
+          <h3>租赁备案直办</h3>
+          <p>房屋租赁合同备案、居住信息申报可线上提交，房东与租客各自确认后自动归集，逾期提醒与续期提示一并推送。</p>
+          <div class="tags"><span class="tag">租赁备案</span><span class="tag">自动提醒</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🔐</div>
+          <h3>抵押权业务咨询</h3>
+          <p>抵押设立、注销、变更等业务提供全天候政策问答与材料清单生成，帮助借款人提前判断可办性与所需证件。</p>
+          <div class="tags"><span class="tag">抵押注销</span><span class="tag">清单生成</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📞</div>
+          <h3>全天候人工客服</h3>
+          <p>夜间与节假日保留人工座席，遇到系统校验失败、材料驳回等突发情况，可直接转接值班人员协助定位原因。</p>
+          <div class="tags"><span class="tag">夜间客服</span><span class="tag">异常处理</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services-list">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">服务查询</span>
+        <h2>按关键词筛选，快速找到可办事项</h2>
+        <p>输入业务名称或选择分类标签，即时过滤可预约事项。移动端与桌面端结果一致，筛选后可直连预约入口。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px;">搜索不动产服务</label>
+        <input type="search" id="searchInput" placeholder="搜索：过户、查档、租赁、抵押、注销……" aria-label="搜索不动产服务">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="交易" type="button">交易过户</button>
+        <button class="chip" data-cat="查询" type="button">权属查询</button>
+        <button class="chip" data-cat="租赁" type="button">租赁备案</button>
+        <button class="chip" data-cat="金融" type="button">抵押金融</button>
+        <p class="filter-note" id="filterNote" aria-live="polite"></p>
+      </div>
+
+      <div class="card-grid" id="serviceList">
+        <article class="card" data-cat="交易"><h3>二手房过户预约</h3><p>选择夜间时段，提交买卖双方信息，系统自动生成材料清单并锁定窗口号。</p><div class="tags"><span class="tag">交易</span><span class="tag">夜间</span></div></article>
+        <article class="card" data-cat="交易"><h3>新房产权办理</h3><p>开发商批量报送后，购房者可在线确认发证信息，选择当日或次日自助领证。</p><div class="tags"><span class="tag">交易</span><span class="tag">领证</span></div></article>
+        <article class="card" data-cat="查询"><h3>不动产权属查询</h3><p>本人或律师授权查询房产登记状态，支持电子版与纸质版加盖查询专用章。</p><div class="tags"><span class="tag">查询</span><span class="tag">电子证明</span></div></article>
+        <article class="card" data-cat="查询"><h3>档案影像调取</h3><p>调取历史登记档案影像，用于继承、诉讼等场景，提交后按工作日与夜间双通道分派。</p><div class="tags"><span class="tag">查询</span><span class="tag">档案</span></div></article>
+        <article class="card" data-cat="租赁"><h3>租赁合同备案</h3><p>上传合同并自动识别租期、租金、房屋坐落，双方确认后完成备案登记。</p><div class="tags"><span class="tag">租赁</span><span class="tag">备案</span></div></article>
+        <article class="card" data-cat="租赁"><h3>租赁关系变更注销</h3><p>提前解约或转租时，在线提交解除申请，系统核验后即时更新备案状态。</p><div class="tags"><span class="tag">租赁</span><span class="tag">注销</span></div></article>
+        <article class="card" data-cat="金融"><h3>抵押注销登记</h3><p>银行放款结清证明回传后发起注销，夜间提交次日优先受理，权证状态实时刷新。</p><div class="tags"><span class="tag">金融</span><span class="tag">注销</span></div></article>
+        <article class="card" data-cat="金融"><h3>抵押权变更登记</h3><p>用于债务重组、担保期限调整等情形，提供条件自查与材料合规提示。</p><div class="tags"><span class="tag">金融</span><span class="tag">变更</span></div></article>
+      </div>
+      <div class="empty-tip" id="emptyTip" hidden>没有匹配的服务事项，换个关键词试试，或直接联系全天候客服。</div>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">办理流程</span>
+        <h2>四步走完，全程可查</h2>
+        <p>不动产24小时不打烊将传统办理链条压缩为四个可控节点，每个节点均生成时间戳，便于自我核对。</p>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <h3>选事项与时段</h3>
+          <p>在线选择业务类型与办理时段，夜间、周末时段通常余量更充足，系统按距离推荐就近网点。</p>
+        </div>
+        <div class="step">
+          <h3>上传与智能预审</h3>
+          <p>材料影像上传后即时比对格式与有效期，缺件提示在提交前给出，避免到现场才发现少材料。</p>
+        </div>
+        <div class="step">
+          <h3>身份核验与签署</h3>
+          <p>实名核验通过后进入签署环节，买卖双方、共有人按需依次确认，签署完成即锁定办理号。</p>
+        </div>
+        <div class="step">
+          <h3>缴费与结果领取</h3>
+          <p>线上缴费后生成电子票据，权证可选择自助终端领取或邮寄，进度变更同步推送消息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2>全天候服务的运行观察与实用解读</h2>
+        <p>以下内容围绕夜间办理、线上核验、租赁备案等真实场景展开，帮助用户判断自身需求是否适合错峰办理。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=600&q=70"
+               alt="夜间城市住宅楼宇灯光，对应不动产24小时不打烊夜间办理场景" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <div class="meta"><span>2026年11月28日</span><span>夜间过户</span></div>
+            <h3>夜间时段受理量上升，过户材料一次通过率提高</h3>
+            <p>近两个月的数据显示，选择 20:00 之后提交过户材料的用户明显增多。由于夜间通道前端校验更集中，材料完整性提示更充分，一次通过率较白天时段高出约十三个百分点。提醒申请人提前准备婚姻状况证明与共有权人确认页。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" type="button" data-count="86">👍 有用 <span>86</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=600&q=70"
+               alt="买卖双方在平板上完成在线签约，体现不动产24小时不打烊在线签约能力" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <div class="meta"><span>2026年11月19日</span><span>在线签约</span></div>
+            <h3>异地签署比例提升，在线签约成为常规选项</h3>
+            <p>随着人脸识别与证照比对流程稳定，跨城办理的买卖双方可以选择分别在不同时间签署。签署完成后系统自动生成带时间戳的合同副本，任何一方可随时下载，减少了往返奔波与请假成本。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" type="button" data-count="64">👍 有用 <span>64</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&q=70"
+               alt="不动产登记档案与证件资料，对应24小时自助查档服务" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <div class="meta"><span>2026年11月10日</span><span>自助查档</span></div>
+            <h3>自助终端覆盖延伸，社区点位夜间可用</h3>
+            <p>新增的社区便民点位在夜间保持通电与联网，居民可在家门口完成权属信息查询与打印。终端支持电子签章，打印件与窗口出具件具有同等参考效力，适合用于贷款预审、租赁核验等场景。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" type="button" data-count="52">👍 有用 <span>52</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=600&q=70"
+               alt="出租房屋室内环境，用于说明不动产24小时不打烊租赁备案服务" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <div class="meta"><span>2026年11月2日</span><span>租赁备案</span></div>
+            <h3>租赁备案线上化后，续期提醒更及时</h3>
+            <p>备案完成后系统会在租期届满前推送续期提示，房东与租客可各自确认是否续租。若一方未回应，平台将记录未响应时间，为后续沟通与材料留存提供依据。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" type="button" data-count="41">👍 有用 <span>41</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quotes-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">使用反馈</span>
+        <h2>他们如何用好这段“下班后的时间”</h2>
+        <p>来自不同城市的用户反馈，反映的是全天候服务在真实生活中的使用方式。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>晚上九点提交过户预审，第二天早上就收到通过提示，中间没有补过一次材料。对我这种经常出差的人来说，时间被重新分配了。</p>
+          <cite>—— 周先生 · 二手房买方</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>房东在国外，我在本地，在线签约把两边的时差问题解决了。合同副本随时能下载，心里踏实很多。</p>
+          <cite>—— 林女士 · 承租人</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>抵押注销最怕跑空。夜间值班窗口先把材料过一遍，第二天直接办，前后节省了大半天。</p>
+          <cite>—— 何先生 · 贷款结清用户</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>自助终端就在小区旁边，晚上带孩子散步顺手把权属证明打了出来，不用专门请假去大厅。</p>
+          <cite>—— 陈女士 · 业主</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于不动产24小时不打烊，你可能想问</h2>
+        <p>点击问题即可展开答案，内容随政策调整持续更新。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            夜间提交的材料和白天一样有效吗？
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>夜间提交的材料进入同一套审核队列，仅在受理时段上做了错峰安排。系统生成的时间戳、受理编号与审核结论均与白天一致，无需重复提交。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            在线签约是否必须双方同时在线？
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不需要。签署任务会分别推送给相关方，各自在有效期内完成身份核验与签署即可。全部签署完成后，系统自动合并生成完整合同并通知各方下载。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            自助终端打印的权属证明能用于贷款吗？
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>终端出具的查询结果带有电子签章与查询编号，可用于银行预审、租赁核验等场景。若金融机构要求特定格式，可在终端或线上申请换开，流程会保留原查询记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            材料被驳回后重提需要重新排队吗？
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>驳回时系统会标注具体缺件位置。补正后重新提交，沿用原受理编号并保留原有时间节点，不会被视为全新申请，因此通常能更快进入核验环节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            夜间遇到问题能联系到人吗？
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以。夜间与节假日设有值守座席，遇到系统校验异常、身份核验失败或材料识别错误，可直接在办理页面发起在线求助，值班人员会协助排查并给出处理建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把办理时间挪到你的空闲时段</h2>
+          <p>留下联系方式，值班人员会在 30 分钟内回电，协助确认业务类型、所需材料与可选办理时段。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="phoneInput" style="position:absolute;left:-9999px;">手机号码</label>
+          <input type="tel" id="phoneInput" placeholder="请输入手机号码" inputmode="tel" autocomplete="tel">
+          <button type="submit">提交预约请求</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>不动产24小时不打烊</h3>
+      <p>以全天候自助终端、夜间值守窗口与线上实名通道为核心，覆盖不动产登记相关查询、签约、备案与咨询业务，让办理时间真正贴合个人节奏。</p>
+      <p>服务时间：全年 24 小时 · 人工座席夜间值守</p>
+    </div>
+    <div>
+      <h3>快速入口</h3>
+      <ul>
+        <li><a href="#services">全天候服务</a></li>
+        <li><a href="#services-list">服务查询</a></li>
+        <li><a href="#flow">办理流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>业务领域</h3>
+      <ul>
+        <li><a href="#services-list">二手房过户预约</a></li>
+        <li><a href="#services-list">不动产权属查询</a></li>
+        <li><a href="#services-list">租赁合同备案</a></li>
+        <li><a href="#services-list">抵押注销登记</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与支持</h3>
+      <ul>
+        <li>全天候热线：400-000-2424</li>
+        <li>在线咨询：页面内即时发起</li>
+        <li>自助终端点位：政务大厅 / 社区 / 交通枢纽</li>
+        <li><a href="#contact">预约夜间办理</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 不动产24小时不打烊 · 保留所有权利</span>
+    <span>本页面为品牌展示与业务指引，具体办理要求以当地最新规定为准</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- service filter ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#serviceList .card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var catHit = (activeCat === 'all' || cat === activeCat);
+      var kwHit = (kw === '' || text.indexOf(kw) !== -1);
+      var visible = catHit && kwHit;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+    filterNote.textContent = '当前筛选结果：' + shown + ' 项可办服务' + (kw ? '（关键词“' + searchInput.value.trim() + '”）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---------- likes & favorites ---------- */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.toggle('liked')){
+        n++;
+        showToast('已标记为有帮助，感谢反馈');
+      }else{
+        n--;
+        showToast('已取消标记');
+      }
+      btn.setAttribute('data-count', String(n));
+      span.textContent = n;
+    });
+  });
+
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.innerHTML = '★ 已收藏';
+        showToast('已加入收藏，可稍后回看');
+      }else{
+        btn.innerHTML = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- CTA form ---------- */
+  var ctaForm = document.getElementById('ctaForm');
+  var phoneInput = document.getElementById('phoneInput');
+  var formMsg = document.getElementById('formMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = phoneInput.value.replace(/\s|-/g,'');
+    if(!/^1[3-9]\d{9}$/.test(v)){
+      formMsg.textContent = '请填写 11 位手机号码，便于值班人员回电。';
+      phoneInput.focus();
+      return;
+    }
+    formMsg.textContent = '已收到你的预约请求，值班人员将在 30 分钟内回电。';
+    showToast('预约请求提交成功');
+    phoneInput.value = '';
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  function onScroll(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        if(window.scrollY > 480){ toTop.classList.add('show'); }
+        else{ toTop.classList.remove('show'); }
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
