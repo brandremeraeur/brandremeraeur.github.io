@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>plpl干杯_干杯plpl官方_plpl干杯品牌</title>
+<meta name="description" content="plpl干杯是专注轻饮社交的年轻品牌，提供plpl干杯果茶、气泡水与线下干杯空间，用一杯好喝的饮品连接好友与城市生活。">
+<meta name="keywords" content="plpl干杯,干杯plpl官方,plpl干杯品牌,轻饮社交,果茶气泡水">
+<meta name="theme-color" content="#0f5f58">
+<link rel="canonical" href="https://www.plpl-ganbei.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "plpl干杯",
+  "alternateName": "plpl干杯品牌",
+  "url": "https://www.plpl-ganbei.example/",
+  "logo": "https://www.plpl-ganbei.example/logo.png",
+  "description": "plpl干杯是专注轻饮社交的年轻品牌，提供果茶、气泡水与线下干杯空间。",
+  "foundingDate": "2019-05-20",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "杭州",
+    "addressRegion": "浙江",
+    "addressCountry": "CN"
+  },
+  "sameAs": [
+    "https://weibo.com/plplganbei",
+    "https://www.xiaohongshu.com/plplganbei"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "plpl干杯官方网站",
+  "url": "https://www.plpl-ganbei.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.plpl-ganbei.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f5f58;
+  --brand-2:#17a398;
+  --brand-3:#ffe08a;
+  --accent:#e8734a;
+  --ink:#132a28;
+  --ink-2:#3c5452;
+  --line:#dbe6e4;
+  --bg:#f4faf8;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(15,95,88,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.4vw,3.2rem);letter-spacing:.5px}
+h2{font-size:clamp(1.4rem,2.6vw,2.1rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:3px;border-radius:6px}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,250,248,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.4px;color:var(--brand)}
+.logo .dot{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(23,163,152,.35);
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .22s,color .22s,transform .22s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e2f2ef;color:var(--brand);transform:translateY(-1px)}
+.nav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:var(--card);border-radius:12px;padding:0;place-items:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);margin:4px auto;transition:.25s;border-radius:2px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.2rem,6vw,4.5rem) 0 clamp(2.4rem,6vw,4rem);
+  background:
+    radial-gradient(900px 480px at 88% -10%,rgba(23,163,152,.20),transparent 62%),
+    radial-gradient(700px 420px at 4% 110%,rgba(255,224,138,.34),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#e2f2ef;color:var(--brand);font-size:.82rem;font-weight:700;
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;border:1px solid #c9e6e2;
+}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--brand-2);display:block;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.hero p.lead{font-size:clamp(1rem,1.3vw,1.14rem);color:var(--ink-2);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;font-size:.96rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(15,95,88,.28)}
+.btn-primary:hover{background:#0c4c46;transform:translateY(-2px);box-shadow:0 14px 28px rgba(15,95,88,.34)}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:26px;box-shadow:var(--shadow);border:1px solid #e6f0ee;
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.float-card{
+  position:absolute;bottom:-14px;left:-10px;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+  font-size:.84rem;
+}
+.float-card b{color:var(--brand)}
+
+/* section base */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand-2);font-weight:700;font-size:.86rem;letter-spacing:.16em;text-transform:uppercase}
+.section-head p{color:var(--ink-2)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;text-align:center;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfe2dd}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 260px;max-width:380px}
+.search-box input{
+  width:100%;padding:.72rem 1rem .72rem 2.5rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:.95rem;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(23,163,152,.14);outline:none}
+.search-box::before{
+  content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-52%);
+  font-size:1.1rem;color:var(--brand-2);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  color:var(--ink-2);font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(15,95,88,.14);border-color:#bfe2dd}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e8f3f1}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{font-size:.74rem;font-weight:700;color:var(--brand);background:#e2f2ef;border-radius:999px;padding:.18rem .62rem}
+.card h3{margin:0;font-size:1.06rem}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.5rem}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.34rem .8rem;font-size:.82rem;color:var(--ink-2);
+  transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.liked{background:#ffeef0;border-color:#f6c2ca;color:#c24157}
+.fav-btn.saved{background:#fff7e0;border-color:#f0d98a;color:#a1740d}
+.empty{display:none;text-align:center;padding:2rem;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.story-grid img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.timeline{margin-top:1.2rem;border-left:2px solid #c9e6e2;padding-left:1.2rem;display:grid;gap:1rem}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+  background:var(--brand-2);border:2px solid var(--bg);
+}
+.timeline b{display:block;color:var(--brand);font-size:.92rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:58em}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.95rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#bfe2dd;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand-2);font-size:1.2rem;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* news */
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.2rem}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-card time{font-size:.8rem;color:var(--brand-2);font-weight:700}
+.news-card h3{margin:.4rem 0 .5rem;font-size:1.05rem}
+.news-card p{font-size:.89rem;color:var(--ink-2);margin:0}
+.news-card .more{margin-top:.8rem;display:inline-block;font-size:.86rem;color:var(--brand);font-weight:600;border-bottom:1px dashed #a9d6d1}
+
+/* join */
+.join{
+  background:linear-gradient(140deg,var(--brand) 0%,#0d7a70 58%,var(--brand-2) 100%);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.join h2{color:#fff}
+.join p{color:#d6f1ee}
+.join .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.join .btn-primary:hover{background:var(--brand-3);color:#0b4a44}
+.join form{display:grid;gap:.7rem}
+.join input{
+  padding:.8rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.join input::placeholder{color:#c9e9e5}
+.join input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2)}
+.form-msg{font-size:.85rem;min-height:1.2em;color:var(--brand-3)}
+
+/* footer */
+footer{background:#0b3f3a;color:#cfe9e6;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer a{color:#cfe9e6;font-size:.9rem;transition:color .2s}
+footer a:hover{color:var(--brand-3)}
+.foot-links{display:grid;gap:.5rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;
+  box-shadow:0 10px 22px rgba(15,95,88,.3);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#0c4c46}
+
+@media(max-width:1024px){
+  .hero-grid,.story-grid,.join{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 4vw 1rem;gap:.3rem;
+    box-shadow:0 14px 26px rgba(15,95,88,.10);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .burger{display:grid}
+  .header-inner{position:relative}
+  .float-card{position:static;margin-top:.9rem;width:fit-content}
+  .stats{grid-template-columns:1fr 1fr}
+  .card .thumb{aspect-ratio:16/9}
+}
+@media(max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-cta .btn{flex:1 1 100%;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap header-inner">
+    <nav class="navbar" aria-label="主导航">
+      <a class="logo" href="#top" aria-label="plpl干杯 首页">
+        <span class="dot" aria-hidden="true">pl</span>
+        plpl干杯
+      </a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav" id="mainnav">
+        <a href="#taste">风味系列</a>
+        <a href="#story">品牌故事</a>
+        <a href="#space">干杯空间</a>
+        <a href="#news">品牌动态</a>
+        <a href="#faq">常见问答</a>
+        <a href="#join">加入干杯</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>轻饮社交品牌 · 2026 秋季新品上线</span>
+        <h1 id="hero-title">plpl干杯：把每一次相聚，都变成一杯好喝的开始</h1>
+        <p class="lead">
+          plpl干杯是一个生长在城市街角的轻饮社交品牌。我们相信，干燥的对话需要一点果香来湿润，
+          加班的夜晚需要一口气泡来收尾。从现泡果茶到低糖气泡水，从外带杯到线下干杯空间，
+          plpl干杯用稳定的风味与松弛的氛围，陪你把平凡的一天喝成值得纪念的一刻。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#taste">探索风味系列</a>
+          <a class="btn btn-ghost" href="#space">查找附近门店</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=1000&q=70" alt="plpl干杯门店吧台上摆放的果茶与气泡饮品">
+        <div class="float-card">
+          <span aria-hidden="true">🍹</span>
+          <span>今日人气款 <b>桂花乌龙 plpl干杯</b></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="品牌数据">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><strong>168</strong><span>家城市干杯空间</span></div>
+        <div class="stat"><strong>2,400万+</strong><span>累计干杯次数</span></div>
+        <div class="stat"><strong>32</strong><span>款在售风味饮品</span></div>
+        <div class="stat"><strong>4.8</strong><span>门店综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="taste" aria-labelledby="taste-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Flavor Collection</span>
+        <h2 id="taste-title">plpl干杯风味系列：从茶园到杯口的风味逻辑</h2>
+        <p>每一款 plpl干杯饮品都遵循“茶底清晰、糖度克制、口感有层次”的三条准则。你可以按品类筛选，也可以直接搜索你熟悉的名字，快速找到今天想喝的那一杯。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索plpl干杯饮品</label>
+          <input id="searchInput" type="search" placeholder="搜索：桂花乌龙、青柠气泡……" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="按品类筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="果茶" aria-pressed="false">果茶</button>
+          <button class="chip" data-cat="气泡" aria-pressed="false">气泡水</button>
+          <button class="chip" data-cat="轻乳" aria-pressed="false">轻乳茶</button>
+          <button class="chip" data-cat="季节" aria-pressed="false">季节限定</button>
+        </div>
+      </div>
+
+      <p class="result-tip" id="resultTip" aria-live="polite">共 8 款在售风味，点击心形可点赞，星形可收藏。</p>
+
+      <div class="cards" id="cards">
+        <article class="card" data-cat="果茶" data-name="桂花乌龙 plpl干杯">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=70" alt="桂花乌龙 plpl干杯 透明杯装果茶特写"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">果茶</span><span class="tag">人气 No.1</span></div>
+            <h3>桂花乌龙 plpl干杯</h3>
+            <p>焙火乌龙打底，干桂花冷露浸香，三分糖带出回甘，是门店复购率最高的一款。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="1284">♡ <span>1284</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="气泡" data-name="青柠海盐气泡">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=800&q=70" alt="青柠海盐气泡饮 加冰杯装饮品"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">气泡水</span><span class="tag">零糖</span></div>
+            <h3>青柠海盐气泡</h3>
+            <p>整颗青柠现榨，加入一小撮海盐提亮酸度，细密气泡在舌尖炸开后留下清爽尾韵。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="942">♡ <span>942</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="轻乳" data-name="生椰茉莉轻乳">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=70" alt="生椰茉莉轻乳茶 奶香饮品格调图"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">轻乳茶</span><span class="tag">低脂</span></div>
+            <h3>生椰茉莉轻乳</h3>
+            <p>茉莉银针鲜萃，搭配轻薄生椰乳，入口是花香的清甜，落喉不留厚腻感。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="1103">♡ <span>1103</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="季节" data-name="白桃气泡 plpl干杯">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=800&q=70" alt="白桃气泡 plpl干杯 季节限定饮品"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">季节限定</span><span class="tag">秋季</span></div>
+            <h3>白桃气泡 plpl干杯</h3>
+            <p>奉化白桃果肉打碎入杯，气泡在杯壁攀爬，桃子香气从开盖那刻就开始。今年限定回归。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="767">♡ <span>767</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="果茶" data-name="鸭屎香柠檬茶">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=70" alt="鸭屎香柠檬茶 手捣柠檬果茶杯"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">果茶</span><span class="tag">手捣</span></div>
+            <h3>鸭屎香柠檬茶</h3>
+            <p>凤凰单丛鸭屎香做茶坯，手捣香水柠檬成茸，茶香与酸涩达成刚刚好的平衡。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="1310">♡ <span>1310</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="气泡" data-name="西柚罗勒气泡">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1570598912132-0fdc1ae61d4e?auto=format&fit=crop&w=800&q=70" alt="西柚罗勒气泡水 粉柚色调饮品"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">气泡水</span><span class="tag">微苦回甘</span></div>
+            <h3>西柚罗勒气泡</h3>
+            <p>红西柚果肉配新鲜罗勒叶，微苦在前、草木清香在后，适合午后需要清醒的时刻。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="658">♡ <span>658</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="轻乳" data-name="黑糖燕麦轻乳">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=70" alt="黑糖燕麦轻乳 杯装轻乳茶"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">轻乳茶</span><span class="tag">燕麦</span></div>
+            <h3>黑糖燕麦轻乳</h3>
+            <p>自熬黑糖挂壁，燕麦奶替代部分乳脂，口感绵密但不喉腻，冷热皆宜。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="885">♡ <span>885</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="季节" data-name="山楂雾霜 plpl干杯">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=800&q=70" alt="山楂雾霜 plpl干杯 冬季限定饮品"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">季节限定</span><span class="tag">暖饮</span></div>
+            <h3>山楂雾霜 plpl干杯</h3>
+            <p>冰糖熬煮山楂果泥，顶部覆一层轻盈奶霜，酸甜浓度随温度上升越喝越暖。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="604">♡ <span>604</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="empty">没有找到匹配的 plpl干杯 饮品，换个关键词试试，比如“乌龙”或“气泡”。</div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap story-grid">
+      <div>
+        <div class="section-head">
+          <span class="kicker">Our Story</span>
+          <h2 id="story-title">从一个想被“干杯”的瞬间开始</h2>
+        </div>
+        <p>
+          2019 年，plpl干杯的第一家门店开在杭州一条并不起眼的巷子里，只有六平方米和两张高脚凳。
+          最初的菜单上只有四款饮品，我们花了整整三个月去调整同一杯乌龙茶的糖度曲线，
+          只为了让不加糖的客人也觉得好喝。创始团队相信，一杯饮品的价值不止在口腔里，
+          更在于它举起来的那一秒钟——无论对面坐的是刚加完班的朋友，还是久未见面的家人。
+        </p>
+        <p>
+          七年之后，plpl干杯把门店开进了 32 座城市的社区与写字楼之间，菜单扩充到 32 款，
+          但研发准则没有变化：茶底必须当日现萃，水果必须整颗处理，糖度与冰块都能按客人意愿调整。
+          我们希望人们记住的不只是 plpl干杯 这四个字，而是与谁一起举过杯、聊过什么。
+        </p>
+        <ul class="timeline">
+          <li><b>2019</b>首店落地杭州，以四款果茶起步，主打“不加糖也好喝”。</li>
+          <li><b>2021</b>推出零糖气泡水系列，正式进入轻饮赛道。</li>
+          <li><b>2023</b>干杯空间上线预约制堂饮，平均停留时长提升至 42 分钟。</li>
+          <li><b>2025</b>合作茶园扩展至 11 处，完成全部茶坯可溯源。</li>
+          <li><b>2026</b>秋季限定白桃气泡回归，同时上线干杯会员日。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=900&q=70" alt="plpl干杯创始团队在门店吧台调制饮品的场景">
+    </div>
+  </section>
+
+  <section id="space" aria-labelledby="space-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Cheers Space</span>
+        <h2 id="space-title">干杯空间：把门店做成可以坐下聊天的客厅</h2>
+        <p>不同于快取的街头档口，plpl干杯的干杯空间强调“可停留”。门店采用原木与哑光金属混搭，吧台保留整排高脚位，靠窗区域设置两人卡座，方便朋友面对面举杯。所有门店统一提供免费冷热水、手机充电与一次性杯盖，晚八点后调低音乐音量，让对话成为主角。</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=70" alt="plpl干杯门店原木吧台与高脚凳空间"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">高脚吧台</span></div>
+            <h3>吧台观台位</h3>
+            <p>面对操作台的一整排高脚位，可以看见现萃茶汤注入冰杯的全过程，适合独自放松或与店员聊天。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=800&q=70" alt="plpl干杯靠窗双人卡座与绿植"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">双人卡座</span></div>
+            <h3>靠窗双人位</h3>
+            <p>自然光最充足的位置，桌面预留杯垫与话题卡，适合两三个人的小型聚会。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=800&q=70" alt="plpl干杯空间内多人圆桌聚会场景"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">圆桌聚会</span></div>
+            <h3>多人圆桌区</h3>
+            <p>可容纳六至八人的圆桌，支持整桌拼单与预约，适合部门小聚与生日庆祝。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">News &amp; Notes</span>
+        <h2 id="news-title">品牌动态与风味笔记</h2>
+        <p>这里记录 plpl干杯 的新品上线、门店计划与研发手记，所有内容都围绕“怎么把一杯饮品做得更值得干杯”展开。</p>
+      </div>
+      <div class="news">
+        <article class="news-card">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>冬季限定「山楂雾霜」全城上架</h3>
+          <p>经过四轮内部盲测，山楂雾霜把酸度控制在 0.9% 左右，配一层轻盈奶霜，热饮版本在门店直接现打，建议十分钟内饮用完毕。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>第 168 家门店落地成都高新</h3>
+          <p>新店延续可停留布局，首次加入开放式烘焙角，供应少量现烤曲奇，与 plpl干杯 果茶形成佐饮搭配。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>茶坯溯源页面正式开放</h3>
+          <p>消费者可在门店扫码查看当季茶坯的产地、采摘批次与烘焙师信息，覆盖乌龙、茉莉银针与单丛三大品类。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h3>干杯会员日改为每月第二个周五</h3>
+          <p>会员日当天全场轻乳茶系列第二杯半价，并额外赠送杯垫纪念卡，可在门店集印。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-09-20">2026 年 9 月 20 日</time>
+          <h3>研发手记：为什么要减掉一半糖</h3>
+          <p>团队用 21 次配方迭代验证了一个结论：把糖度降低 15%，消费者对茶香的识别度反而明显提升。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-09-05">2026 年 9 月 5 日</time>
+          <h3>白桃气泡限定回归，共 40 天</h3>
+          <p>应老客呼声提前返场，供应周期覆盖整个秋季，售完即止，门店不设预售。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于 plpl干杯 的常见问题</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>plpl干杯 的饮品能调整糖度和冰量吗？</summary>
+          <p>可以。门店默认提供标准糖与少冰，点单时可选择无糖、三分糖、五分糖或标准糖，冰块也可选择去冰、少冰、正常冰。推荐第一次尝试桂花乌龙 plpl干杯 时选择三分糖与少冰，更能体会茶香层次。</p>
+        </details>
+        <details>
+          <summary>零糖气泡水真的完全不含糖吗？</summary>
+          <p>plpl干杯 气泡水系列以赤藓糖醇与天然果香调整风味，不额外添加蔗糖。水果原料本身含有少量天然果糖，具体含量以门店张贴的营养成分表为准。</p>
+        </details>
+        <details>
+          <summary>门店可以预约多人圆桌吗？</summary>
+          <p>可以。六人以上的圆桌区支持提前预约，建议至少提前一天预约；预约成功后凭预留手机号到店即可，超时 20 分钟未到店将自动释放座位。</p>
+        </details>
+        <details>
+          <summary>茶叶原料从哪里来，能否查询产地？</summary>
+          <p>plpl干杯 合作茶园目前在 11 处，覆盖福建、云南、广西与浙江。每批茶坯入库时登记采摘批次，门店扫码可查看对应产地的溯源信息。</p>
+        </details>
+        <details>
+          <summary>外带多久喝完口感最好？</summary>
+          <p>果茶与气泡水建议 30 分钟内饮用，轻乳茶建议 40 分钟内饮用。温度升高后奶霜会逐渐消泡，果肉也会沉底，饮用前可轻摇杯身。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="join">
+        <div>
+          <h2 id="join-title">加入干杯：订阅新品与会员日提醒</h2>
+          <p>留下你的邮箱，我们会在新品上线与每月干杯会员日前三天发送提醒。不会发送与 plpl干杯 无关的内容，你可以随时退订。</p>
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接分享给朋友</button>
+        </div>
+        <form id="joinForm" novalidate>
+          <label for="joinEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="joinEmail" type="email" placeholder="name@example.com" required>
+          <label for="joinCity" style="position:absolute;left:-9999px">所在城市</label>
+          <input id="joinCity" type="text" placeholder="所在城市，例如：杭州">
+          <button class="btn btn-primary" type="submit">提交订阅</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>plpl干杯</h3>
+        <p style="font-size:.88rem;margin:0">轻饮社交品牌，专注现萃果茶、零糖气泡与可停留的干杯空间。把每一次相聚，都变成一杯好喝的开始。</p>
+      </div>
+      <div>
+        <h3>风味系列</h3>
+        <div class="foot-links">
+          <a href="#taste">桂花乌龙 plpl干杯</a>
+          <a href="#taste">青柠海盐气泡</a>
+          <a href="#taste">生椰茉莉轻乳</a>
+          <a href="#taste">季节限定</a>
+        </div>
+      </div>
+      <div>
+        <h3>品牌信息</h3>
+        <div class="foot-links">
+          <a href="#story">品牌故事</a>
+          <a href="#space">干杯空间</a>
+          <a href="#news">品牌动态</a>
+          <a href="#faq">常见问答</a>
+        </div>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <div class="foot-links">
+          <a href="#join">加盟与订阅</a>
+          <a href="#join">合作咨询</a>
+          <span style="font-size:.9rem">客服邮箱：hello@plpl-ganbei.example</span>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 plpl干杯 官方网站 · 保留所有权利</span>
+      <span>浙ICP备 00000000 号</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links=[].slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function setActive(){
+    var idx=0,best=-1;
+    sections.forEach(function(s,i){
+      if(!s)return;
+      var top=s.getBoundingClientRect().top;
+      if(top<=140&&top>best){best=top;idx=i;}
+    });
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var cardsWrap=document.getElementById('cards');
+  var cards=[].slice.call(cardsWrap.querySelectorAll('.card'));
+  var tip=document.getElementById('resultTip');
+  var empty=document.getElementById('empty');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var cat=c.getAttribute('data-cat');
+      var name=(c.getAttribute('data-name')+' '+c.textContent).toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okQ=(q===''||name.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    tip.textContent='共 '+shown+' 款在售风味，点击心形可点赞，星形可收藏。';
+    empty.style.display=shown?'none':'block';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      currentCat=chip.getAttribute('data-cat');
+      chips.forEach(function(c){c.setAttribute('aria-pressed',c===chip?'true':'false');});
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn=card.querySelector('.like-btn');
+    var favBtn=card.querySelector('.fav-btn');
+    likeBtn.addEventListener('click',function(){
+      var num=likeBtn.querySelector('span');
+      var base=parseInt(likeBtn.getAttribute('data-count'),10);
+      var liked=likeBtn.classList.toggle('liked');
+      num.textContent=liked?(base+1):base;
+      likeBtn.firstChild.nodeValue=liked?'♥ ':'♡ ';
+      showToast(liked?'已为这款 plpl干杯 点赞':'已取消点赞');
+    });
+    favBtn.addEventListener('click',function(){
+      var saved=favBtn.classList.toggle('saved');
+      favBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏夹':'已移出收藏夹');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享 plpl干杯 吧');
+      }).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 订阅表单 */
+  var form=document.getElementById('joinForm');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('joinEmail');
+    var city=document.getElementById('joinCity');
+    var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email.value.trim())){
+      msg.textContent='请输入正确的邮箱地址，例如 name@example.com。';
+      email.focus();
+      return;
+    }
+    msg.textContent='订阅成功！新品与干杯会员日提醒将发送至 '+email.value.trim()+(city.value.trim()?'（'+city.value.trim()+'）':'')+'。';
+    form.reset();
+    showToast('订阅成功，感谢加入 plpl干杯');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
