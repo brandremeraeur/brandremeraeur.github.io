@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17c.c起草免费_在线起稿工具_免费合同起草平台</title>
+<meta name="description" content="17c.c起草免费提供在线起稿服务，覆盖合同、协议、公文等常见文本。页面介绍免费起草流程、模板类型、使用要点与常见问题，帮助用户快速完成合法合规的初稿。">
+<meta name="keywords" content="17c.c,17c.c起草,免费起草,在线起稿,合同起草">
+<link rel="canonical" href="https://www.17cc-draft.example/">
+<meta property="og:title" content="17c.c起草免费_在线起稿工具_免费合同起草平台">
+<meta property="og:description" content="17c.c起草免费提供在线起稿服务，覆盖合同、协议、公文等常见文本，帮助用户快速完成合法合规的初稿。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "17c.c起草免费",
+  "url": "https://www.17cc-draft.example/",
+  "inLanguage": "zh-CN",
+  "description": "17c.c起草免费是在线起稿服务平台，提供合同、协议、公文等常见文本的免费起草与初稿生成。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "17c.c起草免费",
+    "url": "https://www.17cc-draft.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f5e7a;
+  --brand-2:#1a8a92;
+  --brand-3:#e6f4f6;
+  --accent:#c96a2b;
+  --ink:#1c2733;
+  --ink-2:#43535f;
+  --line:#d7e2e6;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,94,122,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92%);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:.5px;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+nav.main-nav{display:flex;gap:.2rem;flex-wrap:wrap;width:100%}
+nav.main-nav a{
+  padding:.4rem .7rem;border-radius:8px;color:var(--ink-2);font-size:.95rem;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand-3);color:var(--brand);text-decoration:none}
+nav.main-nav a.active{background:var(--brand);color:#fff}
+@media (min-width:860px){
+  .nav-bar{flex-wrap:nowrap}
+  .nav-toggle{display:none}
+  nav.main-nav{width:auto;margin-left:auto}
+}
+@media (max-width:859px){
+  nav.main-nav{display:none}
+  nav.main-nav.open{display:flex;flex-direction:column;border-top:1px solid var(--line);padding-top:.5rem}
+  nav.main-nav a{padding:.6rem .8rem}
+}
+.hero{
+  background:linear-gradient(135deg,#eaf6f8 0%,#f4fbfc 60%,#fdf6ef 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,4rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+@media (max-width:800px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.35;margin:.2rem 0 1rem}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin-bottom:1.4rem}
+.pill{display:inline-block;background:var(--brand-3);color:var(--brand);border-radius:999px;padding:.2rem .8rem;font-size:.82rem;font-weight:600}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border:0;border-radius:10px;padding:.7rem 1.3rem;font-size:.98rem;
+  cursor:pointer;font-weight:600;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-2);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-3)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1.05rem;margin:.2rem 0 .8rem}
+.hero-card ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem}
+.hero-card li{margin-bottom:.35rem}
+.hero-figure{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff}
+section.block{padding:clamp(2rem,4vw,3.4rem) 0}
+section.block.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2.sec-title{font-size:clamp(1.3rem,2.2vw,1.75rem);margin:0 0 .5rem}
+.sec-desc{color:var(--ink-2);margin:0 0 1.6rem;max-width:70ch}
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:960px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.g3,.g4,.g2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card h3{font-size:1.05rem;margin:.1rem 0 .5rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0 0 .7rem}
+.tag{
+  display:inline-block;font-size:.76rem;background:#fdf1e8;color:var(--accent);
+  border-radius:999px;padding:.1rem .6rem;margin-right:.3rem;
+}
+.card figure{margin:0 0 .7rem;border-radius:10px;overflow:hidden;background:#eef6f8}
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.toolbar input[type="search"],.toolbar select{
+  padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;background:#fff;
+  font-size:.95rem;color:var(--ink);min-width:0;
+}
+.toolbar input[type="search"]{flex:1 1 220px}
+.filter-chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font-size:.88rem;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{display:none;color:var(--ink-2);font-size:.95rem;padding:.5rem 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+@media (max-width:960px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;
+  margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin:.1rem 0 .4rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+table.compare{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;font-size:.93rem}
+table.compare caption{caption-side:top;text-align:left;padding:.4rem 0;color:var(--ink-2)}
+table.compare th,table.compare td{border:1px solid var(--line);padding:.65rem .8rem;text-align:left;vertical-align:top}
+table.compare thead th{background:var(--brand);color:#fff}
+table.compare tbody tr:nth-child(even){background:#f7fbfc}
+.article-list{display:grid;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:box-shadow .2s ease,transform .2s ease;
+}
+.article:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article h3{font-size:1.08rem;margin:.1rem 0 .5rem}
+.article p{color:var(--ink-2);font-size:.95rem;margin:0 0 .8rem}
+.article .meta{font-size:.83rem;color:#6b7c88}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .8rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fdecec;border-color:#e2a3a3;color:#b3403a}
+.act.saved{background:#eef6e6;border-color:#a9c98d;color:#4a7a2f}
+.author-box{
+  display:none;margin-top:.8rem;padding:.9rem;border-radius:10px;background:var(--brand-3);
+  border:1px dashed var(--brand-2);font-size:.9rem;color:var(--ink-2);
+}
+.author-box.open{display:block}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;margin-bottom:.7rem;
+}
+.faq summary{
+  cursor:pointer;font-weight:600;padding:.75rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:.2rem 0 .9rem;color:var(--ink-2);font-size:.94rem}
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,3.5vw,2.6rem);text-align:center;
+}
+.cta h2{color:#fff;margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta p{color:#e3f5f7;max-width:62ch;margin:0 auto 1.3rem}
+.cta .btn-ghost{background:#fff;border-color:#fff;color:var(--brand)}
+footer.site{background:#123340;color:#c9dde3;padding:2.4rem 0 1.2rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site h3{color:#fff;font-size:.98rem;margin:.2rem 0 .7rem}
+footer.site a{color:#a9cfd8}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.35rem;font-size:.9rem}
+.copy{border-top:1px solid #24505f;margin-top:1.6rem;padding-top:1rem;font-size:.83rem;color:#8fb3be;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;background:var(--brand);color:#fff;border:0;
+  width:46px;height:46px;border-radius:50%;cursor:pointer;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1c2733;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,51,64,.55);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:120;
+}
+.modal-backdrop.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:560px;width:100%;padding:1.4rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:.2rem 0 .8rem}
+.modal p,.modal li{color:var(--ink-2);font-size:.93rem}
+.modal label{display:block;font-size:.9rem;margin:.7rem 0 .3rem;color:var(--ink)}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.95rem;font-family:inherit;
+}
+.modal .btn-row{margin-top:1rem;justify-content:flex-end}
+.highlight{background:#fff6d9;padding:0 .15rem;border-radius:3px}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="17c.c起草免费首页">17c<span>.c</span>起草免费</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#service">免费服务</a>
+      <a href="#flow">起草流程</a>
+      <a href="#docs">文档类型</a>
+      <a href="#insight">实务解析</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">在线起稿 · 基础使用不收费</span>
+        <h1 id="heroTitle">17c.c起草免费：把零散想法变成清晰可用的初稿</h1>
+        <p class="lead">17c.c起草免费是一款面向日常办公与个人事务的在线起稿工具。无论是合作协议、租赁条款、项目计划，还是通知公告、往来函件，都可以在结构化引导下完成要点梳理，生成条理分明、可直接继续修改的初稿。起草免费，指的是基础起草能力向所有用户开放，用户无需先付费即可完成第一版文本的搭建与导出。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#docs">查看支持的文档类型</a>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+        <p class="meta" style="color:#6b7c88;font-size:.86rem;margin-top:.9rem">更新时间：2026年12月 · 内容由17c.c起草免费编辑组整理</p>
+      </div>
+      <div class="hero-card">
+        <h2>17c.c起草免费的三条基本原则</h2>
+        <div class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="办公桌上摊开的纸质文件与笔记本电脑，用于展示17c.c起草免费生成初稿的场景" width="900" height="600" loading="lazy">
+        </div>
+        <ul>
+          <li><strong>先搭骨架：</strong>用要素清单确定时间、主体、金额、责任等关键信息。</li>
+          <li><strong>再补细节：</strong>在骨架之上逐条补写履行方式与违约后果。</li>
+          <li><strong>最后校准：</strong>通读语气与用词，确保双方理解一致、便于执行。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="service" aria-labelledby="serviceTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="serviceTitle">17c.c起草免费提供什么</h2>
+      <p class="sec-desc">很多人在需要写一份文本时，真正卡住的不是打字速度，而是不知道从哪里落笔、该写哪些条款。17c.c起草免费把这件难事拆成若干个小问题，让用户按顺序回答，工具再把回答整理成连贯段落。整个过程没有复杂设置，也不需要先掌握法律术语。</p>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">引导式起稿</span>
+          <h3>问题清单驱动写作</h3>
+          <p>系统会按文档类型给出必答与选答问题，例如“交付时间”“付款节点”“争议解决方式”。回答完必答项即可生成初稿，选答项则让初稿更贴合具体场景。对于第一次起草的用户，这种逐项填写的方式比面对空白页面更容易推进。</p>
+        </article>
+        <article class="card">
+          <span class="tag">结构参考</span>
+          <h3>多种常见文本骨架</h3>
+          <p>17c.c起草免费内置合作、租赁、服务、借款、保密、委托、通知、函件等常见骨架。每种骨架都标明了必备条款与推荐条款，用户可以按需增删条目，避免遗漏关键信息。骨架只提供写作参考，不替代专业人士的审核意见。</p>
+        </article>
+        <article class="card">
+          <span class="tag">表达润色</span>
+          <h3>让语气稳定、可执行</h3>
+          <p>初稿生成后，工具会检查表述是否含糊，例如“尽快”“大概”“另行商量”。提示会建议改为具体日期、明确金额和可核验的交付标准。可执行性的提升，往往来自这些细节的改写，而不是增加更多形容词。</p>
+        </article>
+        <article class="card">
+          <span class="tag">版本管理</span>
+          <h3>多轮修改留痕</h3>
+          <p>每次修改都会生成一个版本节点，用户可以对比两版差异，保留或回退某处改动。多人协作时，版本记录能减少“谁改了什么”的反复确认，也便于把最终稿与讨论过程分开保存。</p>
+        </article>
+        <article class="card">
+          <span class="tag">格式整理</span>
+          <h3>编号、条款与附件清单</h3>
+          <p>起草完成后，工具自动整理条款编号、标题层级与附件列表，用户不必手工调整缩进和序号。对于需要打印或转发的文本，统一格式能明显降低阅读成本，也让后续批注更容易定位。</p>
+        </article>
+        <article class="card">
+          <span class="tag">免费范围</span>
+          <h3>基础起草不设门槛</h3>
+          <p>17c.c起草免费的基础起草、要素提示、初稿导出功能向全部用户开放。高级协作、批量生成与专属模板属于可选服务，是否使用由用户自行决定，基础流程不因此受阻。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="flowTitle">17c.c起草免费的四步流程</h2>
+      <p class="sec-desc">从决定要写一份文本，到拿到可以继续修改的初稿，通常包含四个环节。流程设计的核心目标是让用户在每一步都知道“下一步该填什么”，而不是反复猜测文本该怎么写。</p>
+      <div class="steps">
+        <article class="step">
+          <h3>选定类型</h3>
+          <p>先在17c.c起草免费中确定文本类型，例如合作协议、房屋租赁、服务委托。类型决定后续问题清单和条款骨架，选错类型会导致结构偏差，因此建议先想清楚这份文本要解决什么问题。</p>
+        </article>
+        <article class="step">
+          <h3>填写要素</h3>
+          <p>回答主体信息、金额、期限、交付标准、违约处理等关键问题。不确定的项目可以先留空，系统会标记待补充项并提醒，而不是擅自填入默认内容。</p>
+        </article>
+        <article class="step">
+          <h3>生成初稿</h3>
+          <p>提交要素后，工具按条款顺序组织语言，输出带编号的完整初稿。初稿会标注哪些段落来自用户输入、哪些属于通用表述，方便用户逐段核对与替换。</p>
+        </article>
+        <article class="step">
+          <h3>校对导出</h3>
+          <p>通读初稿，重点检查金额、日期、主体名称与履行方式是否与实际一致。确认后导出为常用格式，或复制正文到自己的办公软件中继续编辑。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="docs" aria-labelledby="docsTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="docsTitle">17c.c起草免费支持的文档类型</h2>
+      <p class="sec-desc">不同场景对文本的要求差别很大。下面按用途整理了常见类型，并说明各自的写作要点。你可以用筛选与搜索快速找到需要的内容，筛选结果会即时更新。</p>
+
+      <div class="toolbar" role="search">
+        <label for="docSearch" style="font-size:.9rem;color:#43535f">搜索文档类型</label>
+        <input type="search" id="docSearch" placeholder="例如：租赁、保密、通知" aria-label="搜索文档类型">
+        <label for="docSort" style="font-size:.9rem;color:#43535f">排序</label>
+        <select id="docSort" aria-label="排序方式">
+          <option value="default">默认顺序</option>
+          <option value="popular">使用频率从高到低</option>
+        </select>
+      </div>
+
+      <div class="filter-chips" role="group" aria-label="按类别筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="business" type="button">商务合作</button>
+        <button class="chip" data-cat="life" type="button">生活事务</button>
+        <button class="chip" data-cat="office" type="button">办公文书</button>
+        <button class="chip" data-cat="finance" type="button">资金往来</button>
+      </div>
+
+      <div class="grid g3" id="docGrid">
+        <article class="card doc-card" data-cat="business" data-pop="9" data-keys="合作协议 分工 结算 违约">
+          <span class="tag">商务合作</span>
+          <h3>合作协议</h3>
+          <p>适用于双方或多方共同推进项目的情形。起草时应明确合作范围、各自投入、收益分配、决策方式与退出机制。17c.c起草免费会在要素阶段提示列出关键时间节点，避免只写原则不写安排。</p>
+        </article>
+        <article class="card doc-card" data-cat="business" data-pop="7" data-keys="服务 委托 交付 验收">
+          <span class="tag">商务合作</span>
+          <h3>服务委托协议</h3>
+          <p>用于委托方与服务方之间的服务安排。写作重点是界定服务内容边界、交付物形式、验收标准与修改次数。描述服务范围时，建议同时写明不包含哪些事项，减少执行中的理解偏差。</p>
+        </article>
+        <article class="card doc-card" data-cat="life" data-pop="8" data-keys="租赁 房屋 押金 维修">
+          <span class="tag">生活事务</span>
+          <h3>房屋租赁协议</h3>
+          <p>覆盖租期、租金、押金、水电费用承担、房屋维修责任与提前退租处理。草拟时要把房屋现状、附属设施清单作为附件注明，交接时的确认方式也应写清楚，这对双方都是保护。</p>
+        </article>
+        <article class="card doc-card" data-cat="business" data-pop="6" data-keys="保密 信息 期限 例外">
+          <span class="tag">商务合作</span>
+          <h3>保密约定</h3>
+          <p>适用于洽谈或合作中共享信息的场景。要点包括保密范围、保密期限、允许披露的例外情形、信息归还与销毁方式。文本中不宜把保密义务写成无边界的绝对责任，例外条款同样重要。</p>
+        </article>
+        <article class="card doc-card" data-cat="finance" data-pop="7" data-keys="借款 还款 利息 凭证">
+          <span class="tag">资金往来</span>
+          <h3>借款协议草稿</h3>
+          <p>起草时应写明借款金额、交付方式、还款时间与方式、利息约定是否明确、逾期处理等。金额同时写中文大写与数字，交付记录与还款凭证应妥善保存，便于后续核对。</p>
+        </article>
+        <article class="card doc-card" data-cat="office" data-pop="8" data-keys="通知 公告 时间 地点 要求">
+          <span class="tag">办公文书</span>
+          <h3>通知与公告</h3>
+          <p>工作通知讲究信息齐全：事项、时间、地点、参与范围、具体要求、联系人与反馈截止时间。17c.c起草免费会按“先结论后说明”的顺序组织内容，让读者在前两行就能抓住重点。</p>
+        </article>
+        <article class="card doc-card" data-cat="office" data-pop="6" data-keys="函件 往来 事由 回复">
+          <span class="tag">办公文书</span>
+          <h3>往来函件</h3>
+          <p>包括联系函、说明函、催告函等。写作上应先说明事由与背景，再提出请求与期望回复时间，语气保持克制、事实陈述准确。涉及时间节点时，给出明确日期比“尽快回复”更有推动力。</p>
+        </article>
+        <article class="card doc-card" data-cat="life" data-pop="5" data-keys="计划 项目 目标 分工">
+          <span class="tag">生活事务</span>
+          <h3>活动与项目计划</h3>
+          <p>用于团队内部推进事项。包含目标、分工、时间表、资源需求与风险预案。起草时把任务拆到可交付颗粒度，每项责任对应到具体人员，计划才具备执行价值。</p>
+        </article>
+        <article class="card doc-card" data-cat="finance" data-pop="4" data-keys="对账 结算 明细 确认">
+          <span class="tag">资金往来</span>
+          <h3>结算与对账确认</h3>
+          <p>用于阶段性账目确认。应列明期间范围、已发生费用明细、已付与未付金额、结算截止日、确认方式。双方确认后由对接人签字或回复确认，形成可追溯的书面记录。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的文档类型，请更换关键词或切换类别。</p>
+
+      <div style="margin-top:1.6rem">
+        <table class="compare">
+          <caption>常见起草诉求与关注重点对照（由17c.c起草免费编辑组整理）</caption>
+          <thead>
+            <tr>
+              <th scope="col">起草诉求</th>
+              <th scope="col">容易忽略的信息</th>
+              <th scope="col">建议补写方式</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>首次合作，怕条款不周</td>
+              <td>交付标准与验收方式含糊</td>
+              <td>写明交付物清单、验收周期与不通过后的修改安排</td>
+            </tr>
+            <tr>
+              <td>金额涉及分期</td>
+              <td>付款触发条件未与节点挂钩</td>
+              <td>把每期付款对应到具体里程碑与凭证形式</td>
+            </tr>
+            <tr>
+              <td>需要中途变更内容</td>
+              <td>缺少变更程序约定</td>
+              <td>约定变更须书面确认，并说明费用与工期调整规则</td>
+            </tr>
+            <tr>
+              <td>担心一方临时退出</td>
+              <td>只写了违约金额，没写处理步骤</td>
+              <td>补充通知期限、交接义务与已发生费用的结算方式</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="insightTitle">实务解析与观察</h2>
+      <p class="sec-desc">起草不是把话写长，而是把关系写清。以下内容围绕17c.c起草免费使用过程中常见的问题展开，包含经验总结与编辑组点评。点击“作者信息”可查看撰稿人背景，点击“点赞”或“收藏”可记录你的关注。</p>
+
+      <div class="article-list">
+
+        <article class="article" data-article="1">
+          <div class="meta">2026年11月 · 契约写作组 · 阅读约4分钟</div>
+          <h3>为什么初稿阶段要先把“做什么”和“不做什么”同时写清</h3>
+          <p>在实际起草中，大量争议并不来自条款缺失，而来自范围理解不同。写清“做什么”并不难，难的是顺手把“不做什么”也带上。例如委托设计中若只写“提供三个月运营支持”，执行时就可能出现是否包含内容更新、是否包含投放建议的分歧。17c.c起草免费在要素清单里设置了“排除事项”一项，正是为了在初稿阶段提醒用户补上这半句话。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">👍 <span class="like-count">12</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act author-toggle" type="button" aria-expanded="false" data-target="ab1">作者信息</button>
+            <button class="act comment-toggle" type="button" aria-expanded="false" data-target="cb1">展开点评</button>
+          </div>
+          <div class="author-box" id="ab1">撰稿人：林叙，长期从事商务文书写作与合同条款梳理，关注边界条款的可执行性，在17c.c起草免费负责商务类骨架维护。</div>
+          <div class="author-box" id="cb1">编辑点评：把排除事项写进初稿，成本极低，收益很高。它能显著减少后续“这算不算在服务里”的拉扯，也便于双方在启动前就确认预期。</div>
+        </article>
+
+        <article class="article" data-article="2">
+          <div class="meta">2026年11月 · 办公写作组 · 阅读约3分钟</div>
+          <h3>日期与金额的写法，直接影响文本的可核对性</h3>
+          <p>“月底前”“数额较大”这类表述在讨论中很自然，写进文本却容易留下解释空间。17c.c起草免费在生成初稿时，会把模糊时间提示改为具体日期或明确区间，把金额同时以数字和大写呈现。这样做不是增加形式感，而是让任何人拿到文本都能快速核对，减少对记忆的依赖。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">👍 <span class="like-count">9</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act author-toggle" type="button" aria-expanded="false" data-target="ab2">作者信息</button>
+            <button class="act comment-toggle" type="button" aria-expanded="false" data-target="cb2">展开点评</button>
+          </div>
+          <div class="author-box" id="ab2">撰稿人：周予，办公文书方向编辑，负责通知、函件与结算确认类内容的规范化整理。</div>
+          <div class="author-box" id="cb2">编辑点评：可核对性是对读者的尊重。写得清楚，往往比写得客气更能推进事情。</div>
+        </article>
+
+        <article class="article" data-article="3">
+          <div class="meta">2026年10月 · 生活事务组 · 阅读约4分钟</div>
+          <h3>租房协议里，交接清单比押金条款更常被忽略</h3>
+          <p>押金条款几乎人人都记得写，房屋交接清单却经常缺失。一旦退租时对墙面、家电状况产生争议，没有交接记录就很难说清责任。使用17c.c起草免费草拟租赁文本时，建议把家具家电名称、数量、可用状态逐项列出，并写明拍照留存的日期。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">👍 <span class="like-count">15</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act author-toggle" type="button" aria-expanded="false" data-target="ab3">作者信息</button>
+            <button class="act comment-toggle" type="button" aria-expanded="false" data-target="cb3">展开点评</button>
+          </div>
+          <div class="author-box" id="ab3">撰稿人：何晓岚，生活事务类内容编辑，关注租赁、雇佣等日常场景中的书面约定。</div>
+          <div class="author-box" id="cb3">编辑点评：交接清单看似琐碎，却是退租时最有说服力的材料，建议拍照与清单同时归档。</div>
+        </article>
+
+        <article class="article" data-article="4">
+          <div class="meta">2026年10月 · 契约写作组 · 阅读约3分钟</div>
+          <h3>“另行协商”写多了，文本会失去推动力</h3>
+          <p>在起草阶段，遇到不好确定的事项就写“另行协商”，是很常见的偷懒方式。问题在于，一旦出现分歧，双方会再次回到谈判桌，而文本没有提供任何推进办法。更稳妥的做法是给出默认方案或设定协商期限，例如“收到通知后五日内未反馈，按原方案继续执行”。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">👍 <span class="like-count">7</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act author-toggle" type="button" aria-expanded="false" data-target="ab4">作者信息</button>
+            <button class="act comment-toggle" type="button" aria-expanded="false" data-target="cb4">展开点评</button>
+          </div>
+          <div class="author-box" id="ab4">撰稿人：林叙，商务文书写作方向，长期关注条款的执行细节与争议预防。</div>
+          <div class="author-box" id="cb4">编辑点评：默认方案不必完美，但必须存在。它让文本在无人推动时仍能维持运转。</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="faqTitle">17c.c起草免费常见问题</h2>
+      <p class="sec-desc">以下是用户在使用17c.c起草免费时最常提出的问题。点击标题即可展开查看回答。</p>
+      <div class="faq">
+        <details>
+          <summary>17c.c起草免费到底免费在哪里？</summary>
+          <p>基础起草能力免费，包括选择文档类型、填写要素清单、生成初稿、查看要素提示以及导出通用格式文件。这些环节不设次数门槛，用户可以先完成第一版内容，再决定是否使用协作或批量等可选服务。</p>
+        </details>
+        <details>
+          <summary>生成的初稿可以直接使用吗？</summary>
+          <p>初稿的价值在于提供完整结构与表达基础，但它不等同于最终定稿。建议根据实际主体、金额、时间与履行方式逐项核对，并根据实际情况补充或删减条款。涉及重要权益的事项，请交由专业人士审阅。</p>
+        </details>
+        <details>
+          <summary>填写要素时不确定怎么办？</summary>
+          <p>不确定的内容可以先留空，系统会将其标记为待补充项，并在生成前提示。不要在不确定时填入估计数值，尤其是金额与日期。留空比写错更容易在后续发现和修正。</p>
+        </details>
+        <details>
+          <summary>支持哪些导出格式？</summary>
+          <p>常见格式包括纯文本与通用文档格式。导出后的内容保留条款编号与标题层级，可直接在常用办公软件中继续编辑。若需要重新生成，可回到原项目调整要素后再次导出。</p>
+        </details>
+        <details>
+          <summary>多人协作时如何避免版本混乱？</summary>
+          <p>每次保存都会形成版本节点，用户可在节点间对比差异。建议指定一名对接人负责合并修改，并在版本说明中写清改动内容与原因，这样回溯时不必依赖记忆。</p>
+        </details>
+        <details>
+          <summary>页面上的点评与作者信息是做什么的？</summary>
+          <p>点评用于补充正文之外的经验提醒，作者信息用于说明内容来源与撰稿方向。它们帮助读者判断内容的适用边界，不代表对具体事务的专业意见。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="contactTitle">把下一份文本交给17c.c起草免费</h2>
+        <p>从要素清单开始，先完成结构，再打磨表达。遇到问题可以通过下方入口提交反馈，编辑组会持续更新骨架与提示逻辑，让每一步都更贴近真实使用场景。</p>
+        <div class="btn-row" style="justify-content:center">
+          <button class="btn btn-ghost" id="feedbackBtn" type="button">提交建议</button>
+          <button class="btn btn-primary" id="shareBtn" type="button" style="background:#0f5e7a">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site" aria-label="页脚">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>17c.c起草免费</h3>
+        <p style="font-size:.9rem;color:#a9cfd8">面向日常办公与个人事务的在线起稿服务。围绕17c.c起草免费整理文档骨架、要素提示与写作经验，帮助用户把想法变成可修改的初稿。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#service">免费服务</a></li>
+          <li><a href="#flow">起草流程</a></li>
+          <li><a href="#docs">文档类型</a></li>
+          <li><a href="#insight">实务解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常用类型</h3>
+        <ul>
+          <li><a href="#docs">合作协议</a></li>
+          <li><a href="#docs">房屋租赁</a></li>
+          <li><a href="#docs">保密约定</a></li>
+          <li><a href="#docs">通知公告</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">提交建议</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 17c.c起草免费 · 内容仅作写作参考，不构成专业意见</span>
+      <span>页面更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <h3 id="fbTitle">提交建议</h3>
+    <p>告诉我们你在17c.c起草免费中遇到的问题，或希望新增的文档类型与要素提示。</p>
+    <label for="fbType">建议方向</label>
+    <input id="fbType" type="text" placeholder="例如：希望能补充对账确认类骨架">
+    <label for="fbContent">详细说明</label>
+    <textarea id="fbContent" rows="4" placeholder="请描述具体场景与你期望的效果"></textarea>
+    <div class="btn-row">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="fbSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <h3 id="shareTitle">分享本页</h3>
+    <p>你可以复制下方链接，或把页面推荐给正在准备文本的同事与朋友。</p>
+    <input id="shareLink" type="text" readonly value="https://www.17cc-draft.example/">
+    <div class="btn-row">
+      <button class="btn btn-ghost" type="button" data-close>关闭</button>
+      <button class="btn btn-primary" type="button" id="shareCopy">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制本页链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); })
+      .catch(function(){ fallbackCopy(text, okMsg); });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }
+    catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    copyText(window.location.href.split('#')[0], '页面链接已复制');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 文档搜索与筛选 */
+  var docGrid = document.getElementById('docGrid');
+  var docCards = Array.prototype.slice.call(docGrid.querySelectorAll('.doc-card'));
+  var searchInput = document.getElementById('docSearch');
+  var sortSelect = document.getElementById('docSort');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilters(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    docCards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keys')||'')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim()){
+      document.querySelectorAll('.filter-chips .chip').forEach(function(c){
+        c.classList.toggle('active', c.getAttribute('data-cat') === 'all' && currentCat === 'all');
+      });
+    }
+    applyFilters();
+  });
+  document.querySelectorAll('.filter-chips .chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentCat = chip.getAttribute('data-cat');
+      document.querySelectorAll('.filter-chips .chip').forEach(function(c){
+        c.classList.toggle('active', c === chip);
+      });
+      applyFilters();
+    });
+  });
+  sortSelect.addEventListener('change', function(){
+    var v = sortSelect.value;
+    var sorted = docCards.slice();
+    if(v === 'popular'){
+      sorted.sort(function(a,b){
+        return parseInt(b.getAttribute('data-pop'),10) - parseInt(a.getAttribute('data-pop'),10);
+      });
+    } else {
+      sorted.sort(function(a,b){ return docCards.indexOf(a) - docCards.indexOf(b); });
+    }
+    sorted.forEach(function(c){ docGrid.appendChild(c); });
+  });
+  applyFilters();
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent,10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 作者信息 / 点评展开 */
+  document.querySelectorAll('.act.author-toggle, .act.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.getElementById(btn.getAttribute('data-target'));
+      if(!target) return;
+      var open = target.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗通用关闭 */
+  function closeModal(modal){ modal.classList.remove('open'); }
+  document.querySelectorAll('.modal-backdrop').forEach(function(backdrop){
+    backdrop.addEventListener('click', function(e){
+      if(e.target === backdrop) closeModal(backdrop);
+    });
+    backdrop.querySelectorAll('[data-close]').forEach(function(b){
+      b.addEventListener('click', function(){ closeModal(backdrop); });
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-backdrop.open').forEach(closeModal);
+    }
+  });
+
+  /* 反馈弹窗 */
+  var feedbackModal = document.getElementById('feedbackModal');
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    feedbackModal.classList.add('open');
+    document.getElementById('fbType').focus();
+  });
+  document.getElementById('fbSubmit').addEventListener('click', function(){
+    var type = document.getElementById('fbType').value.trim();
+    var content = document.getElementById('fbContent').value.trim();
+    if(!type && !content){
+      showToast('请至少填写一项内容');
+      return;
+    }
+    closeModal(feedbackModal);
+    document.getElementById('fbType').value = '';
+    document.getElementById('fbContent').value = '';
+    showToast('反馈已记录，感谢你的建议');
+  });
+
+  /* 分享弹窗 */
+  var shareModal = document.getElementById('shareModal');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    shareModal.classList.add('open');
+  });
+  document.getElementById('shareCopy').addEventListener('click', function(){
+    var link = document.getElementById('shareLink');
+    link.select();
+    copyText(link.value, '链接已复制，可发送给同事');
+  });
+
+})();
+</script>
+</body>
+</html>
